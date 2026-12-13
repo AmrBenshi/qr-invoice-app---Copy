@@ -1,16 +1,49 @@
-# React + Vite
+# Invoice QR Generator — UI Variant
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An alternative invoice QR generator interface with editable invoice fields, a summary panel, and QR image export.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Invoice data entry
+- QR code rendering
+- Invoice number, date, and amount summary
+- Downloadable QR image
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+React 19 · Vite · JavaScript · qrcode.react
 
-## Expanding the ESLint configuration
+## Project Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- `src/App.jsx` — invoice fields, summary, and QR generation
+- `src/main.jsx` — application entry point
+- `src/App.css` and `src/index.css` — styling
+
+## Getting Started
+
+```bash
+git clone https://github.com/AmrBenshi/qr-invoice-app---Copy.git
+cd qr-invoice-app---Copy
+npm ci
+npm run dev
+```
+
+Open the local URL printed by the development server. Use a compatible Node.js version.
+
+## Build
+
+```bash
+npm run build
+```
+
+## Related project
+
+See [QR Invoice App](https://github.com/AmrBenshi/qr-invoice-app) for the related implementation.
+
+## Project Status
+
+An alternative interface, not a validated tax-invoicing or payment system. Do not share QR codes containing sensitive invoice data. Setup and runtime compatibility should be verified locally.
+
+## Developer Portfolio
+
+Amr Benshi — [GitHub](https://github.com/AmrBenshi) · [Portfolio](https://amr-benshi.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/amrbenshi)
